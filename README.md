@@ -4,6 +4,14 @@
 
 ![Benz and Daimler · Early commercial vehicles](previewimage.png)
 
+## History
+
+On 18 March 1895 an eight-seat Benz motor bus set out from Siegen on the road to Deuz via Netphen. The company operating the route had ordered a motorised version of the Benz Landauer, a carriage whose passengers sat facing one another. Its single-cylinder engine produced just 5 PS. The gradients of the Siegerland and the state of its roads made keeping a timetable difficult, and the service closed before the year was out.
+
+Freight offered another way to put the motor carriage to work. In 1896 Benz supplied a delivery vehicle to Paris and Gottlieb Daimler sent his first motor lorry to London. The driver of the Daimler still sat high on a bench at the front, with the engine tucked away at the rear.
+
+By 1898 Daimler was offering a range of motor buses. The delivery vans, open lorries and passenger vehicles in this collection belong to the years when Benz and Daimler were still independent rivals.
+
 ## Installation
 
 1. [Download 900000022.zip](https://github.com/Infiltrator-Projects/Benz-Daimler-Early-Commercial-Vehicles/raw/refs/heads/main/production/900000022.zip).
