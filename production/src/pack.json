@@ -1,0 +1,430 @@
+{
+  "pack": "Benz-Daimler-Early-Commercial-Vehicles",
+  "repo": "Benz-Daimler-Early-Commercial-Vehicles",
+  "id": "900000022",
+  "title": "Benz and Daimler · Early commercial vehicles",
+  "entries": 18,
+  "selections": 18,
+  "gears": 3,
+  "rpm": 9,
+  "note": "Timber platforms, exposed running gear, separate benches and spoked wheels distinguish these early passenger and goods vehicles. Lighting, cargo placement and engine behaviour are simplified for the simulator.",
+  "vehicles": {
+    "benz_omnibus": {
+      "name": "1895 Benz Motor-Omnibus",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1895 Benz Motor-Omnibus\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 20",
+        "$MOVEMENT_POWER_KW 3.68",
+        "$MOVEMENT_EMPTY_WEIGHT 1.2",
+        "$RESOURCE_CAPACITY 8.0",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 20.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "benz_break12": {
+      "name": "1898 Benz Omnibus Break 12-Sitzer",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1898 Benz Omnibus Break 12-Sitzer\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 30",
+        "$MOVEMENT_POWER_KW 11.03",
+        "$MOVEMENT_EMPTY_WEIGHT 1.4",
+        "$RESOURCE_CAPACITY 12.0",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1898 1900",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 30.0,
+      "siren": false,
+      "paint": [
+        17
+      ]
+    },
+    "benz_break8": {
+      "name": "1899 Benz Omnibus Break 8-Sitzer",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1899 Benz Omnibus Break 8-Sitzer\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 25",
+        "$MOVEMENT_POWER_KW 5.88",
+        "$MOVEMENT_EMPTY_WEIGHT 1.05",
+        "$RESOURCE_CAPACITY 8.0",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1901 1901",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 25.0,
+      "siren": false,
+      "paint": [
+        17
+      ]
+    },
+    "benz_delivery": {
+      "name": "1896 Benz Lieferungswagen",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1896 Benz Lieferungswagen\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 15",
+        "$MOVEMENT_POWER_KW 3.68",
+        "$MOVEMENT_EMPTY_WEIGHT 0.85",
+        "$RESOURCE_CAPACITY 0.3",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$AVAILABLE 1901 1901",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 15.0,
+      "siren": false,
+      "paint": [
+        17
+      ]
+    },
+    "benz_combo": {
+      "name": "1896 Benz Combinations-Lieferungswagen",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1896 Benz Combinations-Lieferungswagen\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 15",
+        "$MOVEMENT_POWER_KW 2.02",
+        "$MOVEMENT_EMPTY_WEIGHT 0.42",
+        "$RESOURCE_CAPACITY 0.3",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$AVAILABLE 1901 1901",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 15.0,
+      "siren": false,
+      "paint": [
+        17
+      ]
+    },
+    "benz_delivery_1898": {
+      "name": "1898 Benz Lieferungswagen 0.4 t",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1898 Benz Lieferungswagen 0.4 t\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 20",
+        "$MOVEMENT_POWER_KW 4.41",
+        "$MOVEMENT_EMPTY_WEIGHT 1.1",
+        "$RESOURCE_CAPACITY 0.4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$AVAILABLE 1901 1901",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 20.0,
+      "siren": false,
+      "paint": [
+        17
+      ]
+    },
+    "benz_combo_1900": {
+      "name": "1900 Benz Combinations-Lieferungswagen 3.5 PS",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1900 Benz Combinations-Lieferungswagen 3.5 PS\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 18",
+        "$MOVEMENT_POWER_KW 2.57",
+        "$MOVEMENT_EMPTY_WEIGHT 0.48",
+        "$RESOURCE_CAPACITY 0.3",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$AVAILABLE 1901 1901",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 18.0,
+      "siren": false,
+      "paint": [
+        17
+      ]
+    },
+    "daimler_truck_1896": {
+      "name": "1896 Daimler Motor-Lastwagen",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1896 Daimler Motor-Lastwagen\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 12",
+        "$MOVEMENT_POWER_KW 2.94",
+        "$MOVEMENT_EMPTY_WEIGHT 1.2",
+        "$RESOURCE_CAPACITY 1.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1901 1901",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 12.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "daimler_truck_1898": {
+      "name": "1898 Daimler Motor-Lastwagen 1.25 t",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1898 Daimler Motor-Lastwagen 1.25 t\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 12",
+        "$MOVEMENT_POWER_KW 4.12",
+        "$MOVEMENT_EMPTY_WEIGHT 2.5",
+        "$RESOURCE_CAPACITY 1.25",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1901 1901",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 12.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "daimler_heavy_1898": {
+      "name": "1898 Daimler Motor-Lastwagen 5 t",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1898 Daimler Motor-Lastwagen 5 t\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 12",
+        "$MOVEMENT_POWER_KW 8.83",
+        "$MOVEMENT_EMPTY_WEIGHT 3.0",
+        "$RESOURCE_CAPACITY 5.0",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1898 1900",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 12.0,
+      "siren": false,
+      "paint": [
+        4
+      ]
+    },
+    "daimler_business": {
+      "name": "1899 Daimler Motor-Geschaeftswagen",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1899 Daimler Motor-Geschaeftswagen\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 16",
+        "$MOVEMENT_POWER_KW 4.12",
+        "$MOVEMENT_EMPTY_WEIGHT 1.1",
+        "$RESOURCE_CAPACITY 0.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1901 1901",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 16.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "daimler_cardan_155": {
+      "name": "1899 Daimler Kardan-Lastwagen 1.55 t",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1899 Daimler Kardan-Lastwagen 1.55 t\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 12",
+        "$MOVEMENT_POWER_KW 2.94",
+        "$MOVEMENT_EMPTY_WEIGHT 1.2",
+        "$RESOURCE_CAPACITY 1.55",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1901 1903",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 12.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "daimler_cardan_250": {
+      "name": "1899 Daimler Kardan-Lastwagen 2.5 t",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1899 Daimler Kardan-Lastwagen 2.5 t\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 12",
+        "$MOVEMENT_POWER_KW 5.88",
+        "$MOVEMENT_EMPTY_WEIGHT 2.0",
+        "$RESOURCE_CAPACITY 2.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1901 1903",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 12.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "daimler_cardan_375": {
+      "name": "1899 Daimler Kardan-Lastwagen 3.75 t",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1899 Daimler Kardan-Lastwagen 3.75 t\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 12",
+        "$MOVEMENT_POWER_KW 7.35",
+        "$MOVEMENT_EMPTY_WEIGHT 2.3",
+        "$RESOURCE_CAPACITY 3.75",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1901 1903",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 12.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "daimler_cardan": {
+      "name": "1899 Daimler Kardan-Lastwagen 5 t",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1899 Daimler Kardan-Lastwagen 5 t\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 12",
+        "$MOVEMENT_POWER_KW 8.83",
+        "$MOVEMENT_EMPTY_WEIGHT 2.5",
+        "$RESOURCE_CAPACITY 5.0",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1899 1903",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 12.0,
+      "siren": false,
+      "paint": [
+        3
+      ]
+    },
+    "benz_truck_1900": {
+      "name": "1900 Benz Motor-Lastwagen 1.25 t",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1900 Benz Motor-Lastwagen 1.25 t\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 15",
+        "$MOVEMENT_POWER_KW 4.41",
+        "$MOVEMENT_EMPTY_WEIGHT 1.4",
+        "$RESOURCE_CAPACITY 1.25",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1901 1903",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 15.0,
+      "siren": false,
+      "paint": [
+        17
+      ]
+    },
+    "benz_truck_250": {
+      "name": "1900 Benz Motor-Lastwagen 2.5 t",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1900 Benz Motor-Lastwagen 2.5 t\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 15",
+        "$MOVEMENT_POWER_KW 7.35",
+        "$MOVEMENT_EMPTY_WEIGHT 2.1",
+        "$RESOURCE_CAPACITY 2.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1901 1903",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 15.0,
+      "siren": false,
+      "paint": [
+        17
+      ]
+    },
+    "benz_truck_500": {
+      "name": "1900 Benz Motor-Lastwagen 5 t",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"1900 Benz Motor-Lastwagen 5 t\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 12",
+        "$MOVEMENT_POWER_KW 10.3",
+        "$MOVEMENT_EMPTY_WEIGHT 3.2",
+        "$RESOURCE_CAPACITY 5.0",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 1900 1903",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 85",
+        "$COUNTRY 39003"
+      ],
+      "count": 1,
+      "speed": 12.0,
+      "siren": false,
+      "paint": [
+        17
+      ]
+    }
+  },
+  "tags": [
+    "2"
+  ]
+}
