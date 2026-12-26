@@ -253,7 +253,7 @@ def carriage(k):
         if not far:box((x,t+.439,b),(.154,.047,.141),'iron')
     spoked(ax,r,w)
 
-def construct(k,v,level):
+def base_shape(k,v,level):
     global group,far,groups,tiny,key
     group='body';groups=defaultdict(list);key=k
     far=level.startswith('lod');tiny=False
@@ -263,3 +263,7 @@ def construct(k,v,level):
 def fittings_ini(k,v):
     a,b,ax,r,w,people,covered=dims(k);t=r*1.59
     return [f'$LIGHT_FORWARD {d*(w-.182):.4f} {t+.319:.4f} {b+.07:.4f}' for d in [-1,1]]+[f'$LIGHT_BACKWARD {d*(w-.182):.4f} {t+.038:.4f} {a-.06:.4f}' for d in [-1,1]]+[f'$PARTICLE_MOVEMENT vehicle_medium 0.21 {t-.138:.4f} {a+.12:.4f}']
+
+def construct(k, v, level):
+    from refit import refit
+    return refit(k, level, base_shape(k, v, level))

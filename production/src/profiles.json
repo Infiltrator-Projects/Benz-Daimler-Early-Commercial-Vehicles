@@ -1,0 +1,48 @@
+{
+  "kind": "open",
+  "map": {
+    "benz_omnibus": "early",
+    "benz_break12": "early",
+    "benz_break8": "early",
+    "benz_delivery": "early",
+    "benz_combo": "early",
+    "benz_delivery_1898": "early",
+    "benz_combo_1900": "early",
+    "daimler_truck_1896": "early",
+    "daimler_truck_1898": "early",
+    "daimler_heavy_1898": "early",
+    "daimler_business": "early",
+    "daimler_cardan_155": "early",
+    "daimler_cardan_250": "early",
+    "daimler_cardan_375": "early",
+    "daimler_cardan": "early",
+    "benz_truck_1900": "early",
+    "benz_truck_250": "early",
+    "benz_truck_500": "early"
+  },
+  "profiles": {
+    "early": {
+      "side": [
+        76,
+        53,
+        49,
+        57,
+        60,
+        51,
+        66,
+        25,
+        88,
+        22,
+        91,
+        33,
+        196,
+        31,
+        198,
+        47
+      ],
+      "references": [
+        "https://mvcoldtimerticker.de/daimler-motor-lastwagen-von-1898/"
+      ]
+    }
+  }
+}

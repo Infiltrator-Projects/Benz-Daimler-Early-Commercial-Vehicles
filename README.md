@@ -14,8 +14,8 @@ By 1898 Daimler was offering a range of motor buses. The delivery vans, open lor
 
 ## Installation
 
-1. [Download 900000022.zip](https://github.com/Infiltrator-Projects/Benz-Daimler-Early-Commercial-Vehicles/raw/refs/heads/main/production/900000022.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000022.tar.xz](https://github.com/Infiltrator-Projects/Benz-Daimler-Early-Commercial-Vehicles/raw/refs/heads/main/production/900000022.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000022/workshopconfig.ini`.
 
 ## Vehicles
